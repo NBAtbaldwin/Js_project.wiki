@@ -28,7 +28,9 @@ This project will also include
 **Day 1**
 * Get basic drum kit functionality, i.e. the user hits a key and a specific sound plays
 * Figure out how to record and save, and loop user-created audio in the window
+
 **Day 2**
+
 * 
 * 
 **Day 3**
