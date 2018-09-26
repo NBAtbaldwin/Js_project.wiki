@@ -19,3 +19,18 @@ This project will also include
 
 ## Technologies, Libraries, APIs
 
+
+## Implementation Timeline
+
+**Day 1**
+* Get basic drum kit functionality, i.e. the user hits a key and a specific sound plays
+* Figure out to record and save user-created audio loop in the window
+**Day 2**
+* 
+* 
+**Day 3**
+* 
+* 
+**Day 4**
+* 
+* 
