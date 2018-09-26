@@ -18,13 +18,16 @@ This project will also include
 * A production README
 
 ## Technologies, Libraries, APIs
-
+* Web audio API
+* JQuery
+* Some kind of bundler?
+* Something to make midi notes draggable
 
 ## Implementation Timeline
 
 **Day 1**
 * Get basic drum kit functionality, i.e. the user hits a key and a specific sound plays
-* Figure out to record and save user-created audio loop in the window
+* Figure out how to record and save, and loop user-created audio in the window
 **Day 2**
 * 
 * 
@@ -32,5 +35,7 @@ This project will also include
 * 
 * 
 **Day 4**
+* Styling
 * 
-* 
+
+## Challenges
