@@ -1,0 +1,21 @@
+## Background
+
+I plan to create a virtual drum machine loosely based on [this](http://sampulator.com/) one. I may add some kind of visualization in as a bonus, but I anticipate that the recording and local saving will be time consuming. 
+
+## MVP
+
+Users will be able to
+
+1. Play audio files by hitting specific keys
+2. Record a 4 bar audio loop that will save in the current window. Key strokes should automatically snap to the nearest 32nd note. 
+3. Play back said loop
+4. Record other audio loops in the same window that will not overwrite prior loops
+5. Mute, solo, and/or play loops simultaneously
+6. Display loops as rectangles that can be rearranged by click and dragging
+
+This project will also include 
+* An About modal with some pointers on how to use 
+* A production README
+
+## Technologies, Libraries, APIs
+
