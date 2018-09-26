@@ -12,6 +12,7 @@ Users will be able to
 4. Record other audio loops in the same window that will not overwrite prior loops
 5. Mute, solo, and/or play loops simultaneously
 6. Display loops as rectangles that can be rearranged by click and dragging
+7. permit user to change tempo
 
 This project will also include 
 * An About modal with some pointers on how to use 
@@ -27,15 +28,17 @@ This project will also include
 
 **Day 1**
 * Get basic drum kit functionality, i.e. the user hits a key and a specific sound plays
-* Figure out how to record and save, and loop user-created audio in the window
+* Figure out how to record, save, and loop user-created audio in the window
 
 **Day 2**
+* Allow user to play and pause their recorded loop
+* Allow user to record loop on top of recorded loop
+* Allow user to mute or solo any created loops
 
-* 
-* 
 **Day 3**
+* Make discrete MIDI notes draggable and snap to 32nd notes
 * 
-* 
+
 **Day 4**
 * Styling
 * 
